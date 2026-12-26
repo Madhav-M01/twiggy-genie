@@ -1,0 +1,8 @@
+.git
+.git-bootstrap
+.npm-cache
+node_modules
+var
+.env
+.env.*
+*.zip
